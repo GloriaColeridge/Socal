@@ -1,0 +1,51 @@
+{
+  "name": "blockchain-social-backend",
+  "version": "1.0.0",
+  "description": "Backend API for blockchain social platform",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "build": "echo 'No build step required'",
+    "test": "jest",
+    "lint": "eslint src --ext .js",
+    "migrate": "node src/scripts/migrate.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^6.0.1",
+    "morgan": "^1.10.0",
+    "dotenv": "^16.0.3",
+    "mongoose": "^7.0.3",
+    "ethers": "^5.7.2",
+    "web3": "^1.8.0",
+    "ipfs-http-client": "^56.0.3",
+    "multer": "^1.4.5-lts.1",
+    "sharp": "^0.32.0",
+    "jsonwebtoken": "^9.0.0",
+    "bcryptjs": "^2.4.3",
+    "express-rate-limit": "^6.7.0",
+    "express-validator": "^6.15.0",
+    "compression": "^1.7.4",
+    "redis": "^4.6.7",
+    "bull": "^4.10.4",
+    "socket.io": "^4.6.1",
+    "winston": "^3.8.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22",
+    "jest": "^29.4.0",
+    "supertest": "^6.3.3",
+    "eslint": "^8.35.0"
+  },
+  "keywords": [
+    "blockchain",
+    "social",
+    "api",
+    "nodejs",
+    "express"
+  ],
+  "author": "Blockchain Social Platform Team",
+  "license": "MIT"
+}
