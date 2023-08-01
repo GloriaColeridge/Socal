@@ -1,0 +1,1 @@
+// Contract utility 1
